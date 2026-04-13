@@ -1,0 +1,22 @@
+{
+  "name": "workflow-marketplace",
+  "description": "boyxs 的 Claude Code 插件市场",
+  "owner": {
+    "name": "boyxs"
+  },
+  "plugins": [
+    {
+      "name": "workflow",
+      "description": "开发工作流：需求分析、架构设计、TDD、测试补充、系统调试、性能优化、代码审查、完成检查。适用于任何语言和技术栈。",
+      "version": "1.1.0",
+      "source": {
+        "source": "github",
+        "repo": "boyxs/workflow"
+      },
+      "author": {
+        "name": "boyxs"
+      },
+      "keywords": ["workflow", "tdd", "debugging", "review", "architecture", "performance"]
+    }
+  ]
+}
