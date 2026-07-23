@@ -7,8 +7,8 @@
   "plugins": [
     {
       "name": "workflow",
-      "description": "开发工作流：需求分析、架构设计、TDD、测试补充、系统调试、性能优化、代码审查、完成检查。适用于任何语言和技术栈。",
-      "version": "1.1.0",
+      "description": "开发工作流插件：覆盖设计、架构、TDD、测试、调试、性能、审查、提交、文档、流程图等全流程开发技能。适用于任何语言和技术栈。",
+      "version": "1.2.0",
       "source": {
         "source": "github",
         "repo": "boyxs/workflow"
