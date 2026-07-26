@@ -13,7 +13,7 @@ boyxs 开发的 Claude Code 插件集合。
 
 | 插件 | 描述 |
 |------|------|
-| [workflow](https://github.com/boyxs/workflow) | 开发工作流：design → architect → tdd → review → done |
+| [workflow](https://github.com/boyxs/workflow) | 开发工作流：design → architect → tdd → review → done；另有 doc / diagram / ship 等工具型技能，以及诊断并优化技能自身的 meta |
 
 ## License
 
